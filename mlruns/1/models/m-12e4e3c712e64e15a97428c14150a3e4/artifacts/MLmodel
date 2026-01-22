@@ -1,0 +1,22 @@
+artifact_path: file:///c:/Users/HP/Desktop/genai/mlruns/1/models/m-12e4e3c712e64e15a97428c14150a3e4/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+mlflow_version: 3.8.1
+model_id: m-12e4e3c712e64e15a97428c14150a3e4
+model_size_bytes: 6493
+model_uuid: m-12e4e3c712e64e15a97428c14150a3e4
+prompts: null
+run_id: a3aeddfb4a344b5d82dd5752b8cbddfa
+utc_time_created: '2026-01-21 17:35:11.049990'
